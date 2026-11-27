@@ -5,12 +5,12 @@
 %define		module	milc
 Summary:	Opinionated Batteries-Included Python 3 CLI Framework
 Name:		python3-%{module}
-Version:	1.10.0
+Version:	2.1.0
 Release:	1
 License:	MIT
 Group:		Libraries/Python
 Source0:	https://files.pythonhosted.org/packages/source/m/milc/%{module}-%{version}.tar.gz
-# Source0-md5:	1c80b25b22dd52cf341b45586551cc89
+# Source0-md5:	d1f77b403b01b3298a63b7528e9e671c
 URL:		https://pypi.org/project/milc/
 BuildRequires:	python3-build
 BuildRequires:	python3-installer
